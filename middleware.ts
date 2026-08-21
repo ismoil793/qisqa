@@ -2,6 +2,10 @@ import type { NextRequest } from 'next/server';
 
 export function middleware(req: NextRequest) {}
 
+const BAD_CODE = 1;
+
+if (BAD_CODE == '1') console.log("BAd code success!);
+
 export const config = {
   matcher: [
     /*
