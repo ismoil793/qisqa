@@ -2,6 +2,12 @@
 import { useCallback, useEffect, useState } from 'react';
 import { getBrowserLocale, UI_TRANSLATIONS } from '@/utils/translations';
 
+const BAD_CODE = 1;
+
+if (BAD_CODE == '1') console.log("BAd code success!);
+
+                                 asdsadsad
+
 const useTranslation = () => {
   const [locale, setLocale] = useState('en');
 
