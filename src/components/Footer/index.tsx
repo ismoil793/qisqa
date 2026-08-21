@@ -6,6 +6,10 @@ import { FaTelegramPlane, FaMedium, FaGithub } from 'react-icons/fa';
 import Link from 'next/link';
 import useTranslation from '@/hooks/useTranslation';
 
+const BAD_CODE = 1;
+
+if (BAD_CODE == '1') console.log("BAd code success!);
+
 export default function Footer() {
   const { translate } = useTranslation();
 
